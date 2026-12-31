@@ -1,0 +1,54 @@
+{
+  "contents": [
+    {
+      "id": "article-1",
+      "title": "はじめてのNext.js",
+      "body": "Next.jsはReactベースのフレームワークで、サーバーサイドレンダリングや静的サイト生成をサポートします。"
+    },
+    {
+      "id": "article-2",
+      "title": "Prisma入門",
+      "body": "PrismaはTypeScript向けのORMで、型安全なデータベース操作が可能になります。"
+    },
+    {
+      "id": "article-3",
+      "title": "microCMSとは",
+      "body": "microCMSは、ノーコードでAPIベースのヘッドレスCMSを構築できるサービスです。"
+    },
+    {
+      "id": "article-4",
+      "title": "Emotionによるスタイリング",
+      "body": "Emotionは、CSS-in-JSライブラリの一つで、高速で柔軟なスタイル記述が可能です。"
+    },
+    {
+      "id": "article-5",
+      "title": "NextAuth.jsの基本",
+      "body": "NextAuth.jsは、Next.jsで認証機能を簡単に構築できるライブラリです。"
+    },
+    {
+      "id": "article-6",
+      "title": "App Router構成の基礎",
+      "body": "App Routerは、Next.jsの新しいルーティング構成で、より柔軟なページ構成が可能です。"
+    },
+    {
+      "id": "article-7",
+      "title": "Zodによるバリデーション",
+      "body": "ZodはTypeScriptネイティブのバリデーションライブラリで、型とスキーマを統一できます。"
+    },
+    {
+      "id": "article-8",
+      "title": "PostgreSQLの基本構文",
+      "body": "PostgreSQLはオープンソースのリレーショナルデータベースで、高い柔軟性を持ちます。"
+    },
+    {
+      "id": "article-9",
+      "title": "Reactフォームの構築",
+      "body": "Reactでフォームを構築する際には、状態管理とバリデーションが重要です。"
+    },
+    {
+      "id": "article-10",
+      "title": "承認制コメントの設計思想",
+      "body": "コメントの承認制は、モデレーションを可能にし、健全なコミュニケーションを維持できます。"
+    }
+  ]
+}
